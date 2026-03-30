@@ -1,0 +1,11 @@
+# Derleme ve geçici dosyalar
+*.exe
+*.o
+*.obj
+temp_*
+compile_err.txt
+run_out.txt
+
+# IDE çıktıları
+turk_ide.exe
+ide_yeni.exe
